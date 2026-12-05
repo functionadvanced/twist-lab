@@ -1,0 +1,21 @@
+Twist Lab · 版权与使用说明
+
+仅供教育用途。禁止商业使用。请勿分发。
+
+本项目用于学习二阶魔方的空间变换与还原算法，以及交互式三维教学演示。
+本网站由 Peizhong Ju 和他的 Codex 共同制作。
+迪士尼、皮克斯、泡泡玛特及相关角色、商品造型、名称和标识的著作权、商标权等权利归各自权利人所有。Twist Lab 是独立制作的教育项目，与上述品牌无隶属或代言关系。
+
+请勿出售本项目、用于广告或其他商业活动。未经相应权利人许可，请勿转载、转发、镜像、重新上传或打包分发本网页、角色模型、角块图卡或下载包，包括免费分发。本说明不授予任何角色或品牌素材的使用许可。
+
+第三方开源组件与字体继续适用各自随附的许可证。Three.js 使用 MIT 许可证（vendor/three-LICENSE.txt）。Bricolage Grotesque 和 DM Sans 使用 SIL Open Font License（见 licenses/ 目录）。
+
+Twist Lab · Copyright and use notice
+
+For educational use only. No commercial use. Do not distribute.
+
+This website was made by Peizhong Ju and his Codex for studying cube rotations and solving algorithms, and for interactive 3D teaching demonstrations. Copyrights, trademarks and other rights in the characters, toy designs, names and logos belong to their respective rights holders, including Disney, Pixar and POP MART. Twist Lab is an independent educational project with no affiliation with or endorsement by those brands.
+
+Do not sell this project or use it for advertising or other commercial purposes. Without permission from the relevant rights holders, do not repost, forward, mirror, re-upload, repackage or distribute this website, character models, corner illustrations or downloadable package, even free of charge. This notice grants no license to any character or brand assets.
+
+Third-party software and fonts remain subject to their own included licenses. Three.js uses the MIT License (vendor/three-LICENSE.txt). Bricolage Grotesque and DM Sans use the SIL Open Font License (see licenses/).
